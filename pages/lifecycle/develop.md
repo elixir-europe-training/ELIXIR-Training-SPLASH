@@ -1,6 +1,6 @@
 ---
 title: Develop
-contributors: [Mark Fernandes, Helena Schnitzer, Alexander Botzki, Mihail Anton, Elin Kronander, Jeanne Wilbrandt, Bruna Piereck, Geert van Geest, Kristen Schroeder]
+contributors: [Mark Fernandes, Helena Schnitzer, Alexander Botzki, Mihail Anton, Elin Kronander, Jeanne Wilbrandt, Bruna Piereck, Geert van Geest, Kristen Schroeder, Junhao Chen]
 ---
 
 This stage involves defining how to achieve the learning outcomes, and translating the designed learning experiences into tangible materials such as presentations, exercises, and guidelines for group discussions. There should be a feedback loop between [design](design.md) and development phases to ensure iterative improvement. 
@@ -21,8 +21,8 @@ The [FAIR principles](https://go-fair.org) (Findability, Accessibility, Interope
 - **Diverse Learning Materials**: Utilise a variety of material formats, such as text, visuals, videos, and interactive exercises, to promote learning.
 - **Engaging Activities**: Incorporate hands-on activities and interactive elements to enhance learner engagement and retention.
 - **Formative Assessment**: Regularly [assess learner understanding](https://elixir-europe-training.github.io/ELIXIR-TrP-GOBLET-Train-the-Trainer/session_4#session-4---part-ii---what-is-assessment) through quizzes, polls, or short exercises to identify knowledge gaps and provide timely feedback.
-- **Teaching aides**: Instructor notes and presenters notes or transcripts should be developed and stored in the same location as presentations and exercises, to facilitate future reuse.
-- **Inclusive Design**: Consider the needs of diverse learners by providing alternative formats and accessibility features - e.g. video captions, colourblind-safe colour palettes...
+- **Teaching aids**: Instructor notes and presenters notes or transcripts should be developed and stored in the same location as presentations and exercises, to facilitate future reuse.
+- **Inclusive Design**: Consider the needs of diverse learners by providing alternative formats and accessibility features, such as video captions, screen-reader-friendly structure, and [colourblind-safe colour palettes](https://doi.org/10.1038/s41467-020-19160-7). See [Dogucu, Johnson, & Ott (2023)](https://doi.org/10.1080/26939169.2023.2165988) for a practical framework for creating accessible and inclusive teaching materials.
 - **Continuous Improvement**: Revisit the [lesson plan](https://elixir-europe-training.github.io/ELIXIR-TrP-GOBLET-Train-the-Trainer/lesson_plan) frequently to guide effective development. Integrate mechanisms to gather feedback from learners and trainers to identify areas for further development of the materials (see also [evaluate](evaluate.md)).
 
 
@@ -59,6 +59,8 @@ Technical infrastructure is a large logistical consideration during development:
 - [The Tyranny of Content: “Content Coverage” as a Barrier to Evidence-Based Teaching Approaches and Ways to Overcome It](https://doi.org/10.1187/cbe.19-04-0079)
 - [The power of feedback](https://doi.org/10.3102/003465430298487)
 - [Inclusive instructional practices: Course design, implementation, and discourse](https://doi.org/10.3389/feduc.2021.602639)
+- [Framework for Accessible and Inclusive Teaching Materials for Statistics and Data Science Courses (Dogucu, Johnson, & Ott, 2023)](https://doi.org/10.1080/26939169.2023.2165988)
+- [The misuse of colour in science communication (Crameri, Shephard, & Heron, 2020)](https://doi.org/10.1038/s41467-020-19160-7)
 - [Universal Design for Learning Guidelines](https://udlguidelines.cast.org/)
 
 
